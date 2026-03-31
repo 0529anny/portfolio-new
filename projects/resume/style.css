@@ -1,0 +1,44 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  background: #000;
+}
+
+body {
+  font-family: sans-serif;
+}
+
+.resume-page {
+  width: 100%;
+}
+
+.resume-page img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.back-link {
+  display: inline-block;
+  margin: 60px auto 80px;
+  padding: 12px 16px;
+  background: transparent;
+ color: #fff;
+  text-decoration: none;
+ border: 1px solid #fff;
+  border-radius: 999px;
+  font-size: 14px;
+}
+
+main {
+  text-align: left;
+}
+
+body {
+  text-align: center;
+}

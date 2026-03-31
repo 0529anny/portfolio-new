@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>All Projects | HYEWON AN</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    .ap-project-head {
+  margin-top: 140px;
+}
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+    }
+
+    html,body{
+      background:#050505;
+      color:#f4f4f4;
+      font-family:'DM Sans',sans-serif;
+    }
+
+    body{
+      min-height:100vh;
+    }
+
+    a{
+      color:inherit;
+      text-decoration:none;
+    }
+
+    img{
+      display:block;
+      width:100%;
+    }
+
+    .ap-page {
+  padding-left: 80px;
+  padding-right: 80px;
+  box-sizing: border-box;
+}
+
+    .ap-nav{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      padding:28px 48px;
+      border-bottom:1px solid rgba(255,255,255,.08);
+    }
+
+    .ap-logo{
+      font-family:'Cormorant Garamond',serif;
+      font-size:30px;
+      font-weight:400;
+      color:#EE8BBE;
+    }
+
+    .ap-back{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  padding:16px 22px;
+  border:1px solid rgba(255,255,255,.18);
+  border-radius:999px;
+  font-size:18px;
+  letter-spacing:.08em;
+  text-transform:uppercase;
+  color:#f3f3f3;
+}
+
+    .ap-section{
+      padding-left:52px;
+      padding-right:52px;
+    }
+
+    .ap-project-head{
+      padding-top:64px;
+      padding-bottom:34px;
+    }
+
+    .ap-label{
+      font-size:14px;
+      color:#8e8e8e;
+      letter-spacing:.02em;
+      margin-bottom:22px;
+      text-transform:uppercase;
+    }
+
+    .ap-grid{
+      display:grid;
+      grid-template-columns:repeat(2,minmax(0,1fr));
+      gap:34px 34px;
+    }
+
+    .ap-card{
+  display:block;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 24px;
+  overflow: hidden;
+  box-sizing: border-box;
+  transition: transform .25s ease, filter .25s ease, border-color .25s ease, box-shadow .25s ease;
+  transform-origin: center center;
+}
+.ap-card:hover{
+  transform: translateY(-6px) scale(1.02);
+  filter: brightness(1.04);
+  border-color: rgba(255,255,255,.9);
+  box-shadow: 0 14px 30px rgba(0,0,0,.28);
+}
+.ap-card,
+.ap-card *{
+  cursor: pointer;
+}
+
+ .ap-thumb{
+  width:100%;
+  border:1px solid rgba(255,255,255,.1);
+  border-radius:14px;
+  overflow:hidden;
+  background:#111;
+  box-shadow:0 0 0 1px rgba(255,255,255,.02) inset;
+}
+
+.ap-thumb img{
+  width:100%;
+  height:auto;
+  object-fit:contain;
+  display:block;
+}
+ .ap-meta{
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-start;
+  gap:16px;
+  padding:50px 50px 50px;
+}
+
+.ap-card-title{
+  font-family:'Cormorant Garamond',serif;
+  font-size:38px;
+  font-weight:400;
+  color:#f3f3f3;
+  margin-bottom:16px;
+}
+
+.ap-card-desc{
+  font-size:14px;
+  line-height:1.6;
+  color:#9d9d9d;
+  max-width:100%;
+  white-space:nowrap;
+  overflow:hidden;
+  text-overflow:ellipsis;
+  margin-bottom:20px;
+}
+
+    .ap-badge{
+      flex-shrink:0;
+      align-self:flex-start;
+      padding:7px 11px;
+      border-radius:999px;
+      background:rgba(255,255,255,.08);
+      color:#d7d7d7;
+      font-size:11px;
+      line-height:1;
+      margin-top:18px;
+    }
+
+    .ap-about-wrap{
+      padding-top:160px;
+      padding-bottom:180px;
+    }
+
+    .ap-about-title{
+      font-size:14px;
+      color:#8e8e8e;
+      letter-spacing:.02em;
+      margin-bottom:34px;
+      text-transform:uppercase;
+    }
+
+    .ap-about-image{
+  width:100%;
+}
+
+.ap-about-image img{
+  width:100%;
+  height:auto;
+  display:block;
+  border-radius:14px;
+}
+
+    .ap-footer{
+      padding:0 52px 40px;
+      color:#7a7a7a;
+      font-size:12px;
+    }
+
+    @media (max-width: 1100px){
+      .ap-grid,
+      .ap-about-grid{
+        grid-template-columns:1fr;
+      }
+
+      .ap-about-left{
+        min-height:auto;
+        gap:40px;
+      }
+    }
+
+    @media (max-width: 768px){
+      .ap-nav{
+        padding:22px 22px;
+      }
+
+      .ap-section{
+        padding-left:22px;
+        padding-right:22px;
+      }
+
+      .ap-footer{
+        padding-left:22px;
+        padding-right:22px;
+      }
+
+      .ap-grid{
+        gap:24px;
+      }
+
+      .ap-card-title{
+        font-size:26px;
+      }
+
+      .ap-about-copy{
+        font-size:22px;
+        line-height:1.7;
+      }
+
+      .ap-about-copy strong{
+        font-size:40px;
+      }
+
+      .ap-info-row{
+        grid-template-columns:1fr;
+        gap:12px;
+      }
+
+      .ap-info-main{
+        font-size:22px;
+      }
+    }
+    .ap-contact {
+  padding: 120px 40px 100px;
+  text-align: center;
+}
+
+.ap-contact-link {
+  display: inline-block;
+  color: #BD7F98;
+  text-decoration: none;
+  font-size: 24px;
+  cursor: pointer;
+  transition: opacity 0.25s ease, text-shadow 0.25s ease, transform 0.25s ease;
+  text-shadow: 0 0 10px rgba(255,255,255,0.08);
+}
+
+.ap-contact-link:hover {
+  opacity: 0.95;
+  transform: translateY(-3px);
+  text-shadow:
+    0 0 12px rgba(255,255,255,0.16),
+    0 0 24px rgba(255,255,255,0.08);
+}
+  </style>
+</head>
+<body>
+  <div class="ap-page">
+
+    <nav class="ap-nav">
+      <div class="ap-logo">HYEWON AN</div>
+      <a href="./index.html" class="ap-back">Back to Landing</a>
+    </nav>
+
+   <section class="ap-section ap-project-head" id="work">
+      <p class="ap-label">Project</p>
+
+      <div class="ap-grid">
+        <a class="ap-card" href="./projects/toss/index.html">
+          <div class="ap-thumb">
+           <img src="./projects/toss/img/thumb.png" alt="Toss Bank">
+          </div>
+          <div class="ap-meta">
+            <div>
+           
+              <h2 class="ap-card-title">Toss Bank</h2>
+              <p class="ap-card-desc">여행 전 환전 흐름을 더 쉽게 이해하고 준비할 수 있도록 재구성한 UX 제안 프로젝트.</p>
+            </div>
+            <span class="ap-badge">Fintech · UX</span>
+          </div>
+        </a>
+
+        <a class="ap-card" href="./projects/nolro/index.html">
+          <div class="ap-thumb">
+            <img src="./projects/nolro/img/thumb.png" alt="Cafe NOLRO">
+          </div>
+          <div class="ap-meta">
+            <div>
+              
+              <h2 class="ap-card-title">Cafe NOLRO</h2>
+              <p class="ap-card-desc">반려인과 비반려인이 함께 머물 수 있는 카페 경험을 브랜드와 서비스 관점에서 설계한 프로젝트.</p>
+            </div>
+            <span class="ap-badge">Brand · App</span>
+          </div>
+        </a>
+
+        <a class="ap-card" href="./projects/hechime/index.html">
+          <div class="ap-thumb">
+            <img src="./projects/hechime/img/thumb.png" alt="Hechi Me">
+          </div>
+          <div class="ap-meta">
+            <div>
+             
+              <h2 class="ap-card-title">Hechi Me</h2>
+              <p class="ap-card-desc">외국인 사용자가 한국 관광을 더 재미있게 경험할 수 있도록 미션과 탐색 요소를 결합한 서비스 기획.</p>
+            </div>
+            <span class="ap-badge">Travel · Gamification</span>
+          </div>
+        </a>
+
+        <a class="ap-card" href="./projects/artrade/index.html">
+          <div class="ap-thumb">
+            <img src="./projects/artrade/img/thumb.png" alt="Artrade">
+          </div>
+          <div class="ap-meta">
+            <div>
+              
+              <h2 class="ap-card-title">Artrade</h2>
+              <p class="ap-card-desc">미술품과 미술용품 거래를 더 편리하게 만들기 위해 카테고리 구조와 탐색 흐름을 정리한 플랫폼 제안.</p>
+            </div>
+            <span class="ap-badge">Marketplace · Art</span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+ <section class="ap-section ap-about-wrap" id="about">
+  <p class="ap-about-title">About Me</p>
+  <div class="ap-about-image">
+    <img src="./projects/resume/img/about-me.png" alt="About Me">
+  </div>
+</section>
+
+    <footer class="ap-footer">
+      HYEWON AN — Seoul, Korea
+    </footer>
+  </div>
+  <section class="ap-section ap-contact" id="contact">
+  <p class="ap-label">Contact</p>
+  <a href="mailto:0529anny@gmail.com" class="ap-contact-link">0529anny@gmail.com</a>
+</section>
+
+</body>
+</html>
